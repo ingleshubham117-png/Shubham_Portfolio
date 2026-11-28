@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shubham Ingle | Power BI Developer</title>
+<meta name="description" content="Power BI Developer with 4.6 years of experience in DAX optimization, data modeling, RLS and Microsoft Fabric. Based in Pune, India.">
+<link rel="alternate" type="text/markdown" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f6f8;--surface:#fff;--ink:#161b26;--muted:#5b6475;--line:#dfe3ea;--accent:#f2c811;--accent-ink:#161b26;--bar:#2b3a55}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121620;--surface:#1a2030;--ink:#eef1f6;--muted:#9aa4b8;--line:#2b3347;--bar:#f2c811}}
+:root[data-theme=dark]{--bg:#121620;--surface:#1a2030;--ink:#eef1f6;--muted:#9aa4b8;--line:#2b3347;--bar:#f2c811}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'IBM Plex Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:20px;height:58px}
+nav b{font-family:'Bricolage Grotesque';font-weight:800;margin-right:auto}
+nav a{text-decoration:none;color:var(--muted);font-size:15px}nav a:hover{color:var(--ink)}
+button{font:inherit;cursor:pointer}
+.icon{background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:4px 10px}
+section{padding:64px 0 8px}
+h2{font-size:30px;margin-bottom:24px}
+.hero{padding:72px 0 24px}
+.hero h1{font-size:clamp(40px,8vw,76px);font-weight:800;letter-spacing:-.02em}
+.hero .role{font-size:clamp(20px,3vw,26px);font-family:'Bricolage Grotesque';color:var(--muted);margin:8px 0 20px}
+.hero p{max-width:62ch;color:var(--muted);margin:0 0 24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--line);text-decoration:none;font-weight:500;background:var(--surface)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px;color:var(--muted);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:6px 14px;border-radius:999px;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;min-height:120px}
+.row{display:grid;grid-template-columns:minmax(150px,1.2fr) 3fr 56px;gap:14px;align-items:center;padding:10px 0}
+.row+.row{border-top:1px solid var(--line)}
+.row small{display:block;color:var(--muted);font-size:13px}
+.track{height:14px;background:var(--line);border-radius:7px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--bar);border-radius:7px;transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.row strong{font-family:'Bricolage Grotesque';font-size:20px;text-align:right}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--line)}
+.tab{background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);padding:10px 14px;margin-bottom:-1px}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--accent);font-weight:500}
+.panel{padding-top:22px}
+.panel h3{font-size:22px}.panel .meta{color:var(--muted);margin:2px 0 14px}
+.panel ul{margin:0;padding-left:20px;max-width:78ch}.panel li{margin:7px 0}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.skills div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.skills h3{font-size:18px;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{border:1px solid var(--line);border-radius:6px;padding:3px 10px;font-size:14px}
+.proj{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:12px;padding:24px}
+.proj h3{font-size:22px;margin-bottom:10px}.proj ul{padding-left:20px;margin:0}.proj li{margin:6px 0}
+footer{padding:64px 0;color:var(--muted)}
+@media (max-width:640px){nav a{display:none}.row{grid-template-columns:1fr 50px}.row .track{grid-column:1/-1;order:3}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main">
+<b>SI</b><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#project">Project</a><a href="#contact">Contact</a>
+<button class="icon" id="theme" aria-label="Toggle dark mode">◐</button></nav></div></header>
+<main class="wrap">
+<div class="hero">
+<h1>Shubham C. Ingle</h1>
+<div class="role">Power BI Developer</div>
+<p>4.6 years building enterprise BI for manufacturing and finance teams. I tune DAX, design star and snowflake models, secure data with row-level security, and cut Microsoft Fabric capacity costs. I also delivered an end-to-end MicroStrategy to Power BI migration.</p>
+<div class="cta"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="#experience">View experience</a><a class="btn" href="https://www.linkedin.com/in/shubham-ingle117" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="facts"><span>Pune, Maharashtra</span><span>Senior Power BI Developer</span><span>B.E., Amravati University</span></div>
+</div>
+
+<section id="impact"><h2>Measured impact</h2>
+<div class="chips" id="chips" role="group" aria-label="Filter impact by company"></div>
+<div class="chart" id="chart" aria-live="polite"></div></section>
+
+<section id="experience"><h2>Experience</h2>
+<div class="tabs" role="tablist" id="tabs"></div><div class="panel" id="panel" role="tabpanel"></div></section>
+
+<section id="skills"><h2>Skills</h2><div class="skills">
+<div><h3>Power BI</h3><div class="tags"><span>Power BI Desktop</span><span>Power BI Service</span><span>DAX (advanced)</span><span>Power Query (M)</span><span>Row-level security</span><span>Gateway and scheduled refresh</span><span>Report building</span></div></div>
+<div><h3>Data and modeling</h3><div class="tags"><span>Star schema</span><span>Snowflake schema</span><span>SQL</span><span>ETL with Power Query</span><span>Microsoft Fabric</span></div></div>
+<div><h3>Tools</h3><div class="tags"><span>SQL Server</span><span>Tabular Editor</span><span>DAX Studio</span><span>MS Excel</span><span>Python (data analysis)</span><span>Tableau (basic)</span></div></div>
+</div></section>
+
+<section id="project"><h2>Key project</h2><div class="proj">
+<h3>Power BI report optimization and Fabric capacity cost reduction</h3>
+<ul><li>Audited 8 high-priority reports for performance bottlenecks and design gaps against IT standards.</li>
+<li>Analyzed model metadata with Tabular Editor and DAX Studio on datasets with billions of rows.</li>
+<li>Found inefficient DAX, model design issues and resource-heavy report patterns driving Fabric usage.</li>
+<li>Delivered tactical fixes for immediate savings and strategic standards for long-term sustainability.</li>
+<li>Presented findings to stakeholders in business-friendly terms.</li></ul></div></section>
+
+<section id="education"><h2>Education</h2><p><b>Bachelor of Engineering</b>, Amravati University, 2013–2017<br><span style="color:var(--muted)">CGPA 7.45 (68.45%)</span></p></section>
+</main>
+<footer id="contact"><div class="wrap"><h2>Contact</h2>
+<div class="cta"><a class="btn main" href="mailto:shubhamingle117@outlook.com">shubhamingle117@outlook.com</a><a class="btn" href="tel:+918485972303">+91 84859 72303</a><a class="btn" href="https://www.linkedin.com/in/shubham-ingle117" target="_blank" rel="noopener">LinkedIn</a></div>
+<p>Pune, Maharashtra, India. AI agents can read a structured summary at <a href="/llms.txt">/llms.txt</a>.</p></div></footer>
+<script>
+const jobs=[
+{id:'Zorba',co:'Zorba AI Talent Consulting',dates:'May 2026 – Nov 2026',role:'Senior Power BI Developer',pts:['Audited 8 high-priority Power BI reports for performance bottlenecks and design gaps.','Analyzed model metadata with Tabular Editor and DAX Studio across datasets with billions of rows.','Identified inefficient DAX measures and resource-heavy report patterns driving high Fabric capacity usage.','Delivered tactical fixes for immediate capacity reduction and proposed strategic standards for long-term sustainability.','Optimized models and reports, lowering Fabric capacity utilization.','Presented recommendations to stakeholders in clear, business-friendly terms.']},
+{id:'Nobletex',co:'Nobletex Pvt. Ltd',dates:'Feb 2026 – May 2026',role:'Senior Power BI Developer',pts:['Led requirements gathering and architected a centralized Power BI stock reporting solution, replacing 100% manual Excel reporting across departments.','Built a row-level security framework for Stock Analysis reports for role-based access and governance.','Configured the On-Premises Data Gateway with scheduled refresh, removing manual data extraction.']},
+{id:'Green Gene',co:'Green Gene Enviro Protection and Infra. Ltd',dates:'Mar 2024 – Feb 2026',role:'Power BI Developer',pts:['Built the enterprise-wide AFRF Production Dashboard for 50+ users across 4+ business units, improving operational efficiency by 30%.','Reduced report load times by 40% with advanced DAX optimization.','Designed an RLS framework securing access for 30+ stakeholders.','Led star and snowflake modeling, processing 9M+ records daily at 99.9% accuracy.','Developed 10+ complex KPI dashboards with custom visuals.','Automated refresh with Power BI Service and Gateway, cutting manual effort by 60%.']},
+{id:'Codify',co:'Codify Software Services',dates:'Mar 2022 – Mar 2024',role:'Power BI Developer',pts:['Developed 10+ dashboards for 20+ business users across departments.','Wrote time-intelligence DAX (YTD, MTD, QTD), improving reporting accuracy by 25%.','Added drill-down, drill-through and bookmarks, reducing analysis time by 45%.','Optimized SQL queries and stored procedures, improving extraction performance by 35%.','Managed workspace permissions, content packs and app deployment.']}];
+const stats=[
+{co:'Green Gene',l:'Operational efficiency',s:'AFRF Production Dashboard',v:30},
+{co:'Green Gene',l:'Faster report load times',s:'DAX optimization',v:40},
+{co:'Green Gene',l:'Less manual effort',s:'Automated refresh',v:60},
+{co:'Codify',l:'Reporting accuracy',s:'Time-intelligence DAX',v:25},
+{co:'Codify',l:'Shorter analysis time',s:'Drill-through and bookmarks',v:45},
+{co:'Codify',l:'Faster data extraction',s:'SQL and stored procedures',v:35}];
+const $=s=>document.querySelector(s);
+const names=['All','Green Gene','Codify'];
+$('#chips').innerHTML=names.map((n,i)=>`<button class="chip" aria-pressed="${i==0}">${n}</button>`).join('');
+function draw(f){
+ $('#chart').innerHTML=stats.filter(s=>f=='All'||s.co==f).map(s=>`<div class="row"><div>${s.l}<small>${s.co}: ${s.s}</small></div><div class="track"><div class="fill" data-w="${s.v}"></div></div><strong>${s.v}%</strong></div>`).join('');
+ requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.fill').forEach(e=>e.style.width=e.dataset.w+'%')));
+}
+$('#chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c==b));draw(b.textContent)};
+draw('All');
+$('#tabs').innerHTML=jobs.map((j,i)=>`<button class="tab" role="tab" aria-selected="${i==0}" data-i="${i}">${j.id}</button>`).join('');
+function show(i){const j=jobs[i];document.querySelectorAll('.tab').forEach((t,k)=>t.setAttribute('aria-selected',k==i));
+ $('#panel').innerHTML=`<h3>${j.role}</h3><div class="meta">${j.co}, ${j.dates}</div><ul>${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul>`}
+$('#tabs').onclick=e=>{const t=e.target.closest('.tab');if(t)show(+t.dataset.i)};
+show(0);
+$('#theme').onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'};
+</script>
+</body>
+</html>

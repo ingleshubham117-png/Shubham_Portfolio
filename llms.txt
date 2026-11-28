@@ -1,0 +1,40 @@
+# Shubham C. Ingle
+
+> Power BI Developer (Senior) with 4.6 years of experience delivering enterprise BI solutions in manufacturing and finance. Specializes in DAX optimization, data modeling (star and snowflake), row-level security, Microsoft Fabric capacity optimization, and MicroStrategy to Power BI migration. Based in Pune, Maharashtra, India.
+
+## Contact
+- Email: shubhamingle117@outlook.com
+- Phone: +91-8485972303
+- LinkedIn: https://www.linkedin.com/in/shubham-ingle117
+- Location: Pune, Maharashtra, India
+
+## Core skills
+- Power BI: Desktop, Service, DAX (advanced), Power Query (M), RLS, Gateway and scheduled refresh, report building
+- Data: Star and snowflake schema, SQL, ETL with Power Query, Microsoft Fabric
+- Tools: SQL Server, Tabular Editor, DAX Studio, MS Excel, Python (data analysis), Tableau (basic)
+
+## Experience
+### Senior Power BI Developer, Zorba AI Talent Consulting Pvt. Ltd (May 2026 – Nov 2026)
+- Audited 8 high-priority Power BI reports for performance and design gaps against IT standards.
+- Analyzed model metadata with Tabular Editor and DAX Studio on datasets with billions of rows.
+- Found inefficient DAX, model design issues and resource-heavy patterns driving Fabric capacity usage; delivered tactical and strategic fixes and lowered capacity utilization.
+
+### Senior Power BI Developer, Nobletex Pvt. Ltd (Feb 2026 – May 2026)
+- Architected a centralized Power BI stock reporting solution replacing 100% manual Excel reporting.
+- Built an RLS framework for Stock Analysis reports; configured On-Premises Gateway with scheduled refresh.
+
+### Power BI Developer, Green Gene Enviro Protection and Infra. Ltd (Mar 2024 – Feb 2026)
+- Built the AFRF Production Dashboard for 50+ users across 4+ business units: 30% operational efficiency improvement.
+- DAX optimization cut report load times by 40%; automated refresh cut manual effort by 60%.
+- RLS for 30+ stakeholders; star and snowflake models processing 9M+ records daily at 99.9% accuracy; 10+ KPI dashboards.
+
+### Power BI Developer, Codify Software Services (Mar 2022 – Mar 2024)
+- Delivered 10+ dashboards for 20+ users; time-intelligence DAX (YTD, MTD, QTD) improved accuracy by 25%.
+- Drill-down, drill-through and bookmarks reduced analysis time by 45%; SQL tuning improved extraction performance by 35%.
+- Managed workspace permissions, content packs and app deployment.
+
+## Key project
+- Power BI Report Optimization and Fabric Capacity Cost Reduction: audit of 8 reports, billion-row model analysis, tactical and strategic recommendations, reduced Fabric capacity use.
+
+## Education
+- Bachelor of Engineering, Amravati University, 2013–2017 (CGPA 7.45, 68.45%)
